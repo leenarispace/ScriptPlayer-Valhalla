@@ -4,7 +4,8 @@
 >해당 플러그인의 문법과 대체로 일치합니다만, 선택지 문법은 제대로 구현되어있지 않습니다.
 >https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md
 ## 필수 문법
-1. 스크립트가 성립되기 위해서는 아래 문법이 스크립트의 시작과 끝에 필수적으로 들어가야 합니다.
+스크립트가 성립되기 위해서는 아래 문법이 스크립트의 시작과 끝에 필수적으로 들어가야 합니다.
+아래 문법이 없으면 스크립트가 제대로 작동하지 않습니다.
 ```
 -> 스크립트 이름
 === 스크립트 이름 ===
@@ -13,7 +14,12 @@
 
 -> END
 ```
-  위 문법이 없으면 스크립트가 제대로 작동하지 않습니다.
+## 파일 저장
+확장자는 **.ink**입니다.</br>
+메모장을 사용해도 되지만, Sublime Text나 VS Code와 같은 텍스트 편집기를 추천합니다.</br>
+텍스트 편집기로 스크립트를 편집한 뒤, 확장자를 .ink로 변경하면 됩니다.
+>Sublime Text: https://www.sublimetext.com/download</br>
+>VS Code: https://code.visualstudio.com/download
 ## 캐릭터 선언
 스크립트의 맨 위에 아래 4줄이 필수적으로 들어가야 합니다.
 ```
